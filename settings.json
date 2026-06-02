@@ -8,7 +8,7 @@
   "server": {
     "ip": "MickeyKing42.aternos.me",
     "port": 31058,
-    "version": "26.1.2",
+    "version": "26.1.2(67)",
     "try-creative": false
   },
   "position": {
@@ -19,6 +19,7 @@
   },
   "utils": {
     "auto-auth": {
+       
       "enabled": true,
       "password": "chalol78"
     },
