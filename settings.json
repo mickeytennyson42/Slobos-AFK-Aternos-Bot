@@ -8,8 +8,7 @@
   "server": {
     "ip": "MickeyKing42.aternos.me",
     "port": 31058,
-    "version": "1.21.1",
-    "try-creative": false
+    "version": "1.21.1"
   },
   "position": {
     "enabled": true,
