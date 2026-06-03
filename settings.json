@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "MickeyKing42.aternos.me:31058",
+    "ip": "MickeyKing42.aternos.me",
     "port": 31058,
     "version": "1.21.1",
     "try-creative": false
